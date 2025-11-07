@@ -436,6 +436,9 @@ const steelConfig: { baseURL: string; steelAPIKey?: string } = {
 };
 if (steelKey) {
   steelConfig.steelAPIKey = steelKey;
+} else if (steelLocal) {
+  // In local mode, provide a dummy API key to avoid initialization error
+  steelConfig.steelAPIKey = "dummy-local-key";
 }
 
 const steel = new Steel(steelConfig);

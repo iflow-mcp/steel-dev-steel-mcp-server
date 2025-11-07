@@ -1,5 +1,5 @@
 {
-    "name": "@steel-dev/mcp-server",
+    "name": "@iflow-mcp/steel-dev-steel-mcp-server",
     "version": "0.0.1",
     "description": "MCP server for browser automation using Steel and Puppeteer",
     "license": "MIT",
